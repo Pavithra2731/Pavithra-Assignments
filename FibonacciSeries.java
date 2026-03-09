@@ -6,8 +6,8 @@ public class FibonacciSeries {
         int a = 0; 
         int b = 1;
 
-         for (int i = 1; i <= range; ++i) {
-            System.out.print(a + (i == range ? "" : ", "));
+         for (int i = 1; i <= range; i++) {
+            System.out.println(a);
 
          int c = a+b;
              a = b;
@@ -16,3 +16,4 @@ public class FibonacciSeries {
 }
 
 }
+
